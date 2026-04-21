@@ -351,7 +351,7 @@
   <div class="toastOverlay" id="toastOverlay" aria-hidden="true">
     <div class="toast">
       <p class="big" id="toastBig">答對了</p>
-      <p class="small" id="toastSmall">下一題</p>
+      <p class="small" id="toastSmall">下一󠇢題</p>
     </div>
   </div>
 
@@ -372,7 +372,7 @@
       <h2 id="endTitle">完成本回合</h2>
       <p id="endText">你答對了 0 / 3 題。</p>
       <div class="btnRow">
-        <button class="primaryBtn" id="btnRestart">再玩一次</button>
+        <button class="primaryBtn" id="btnRestart">再玩一󠇡次</button>
       </div>
     </div>
   </div>
@@ -542,7 +542,7 @@
       function showToast(isCorrect){
         toastBig.textContent = isCorrect ? '答對了' : '答錯了';
         toastBig.style.color = isCorrect ? 'var(--good)' : 'var(--bad)';
-        toastSmall.textContent = (qIndex < TOTAL_QUESTIONS) ? '下一題' : '結束本回合';
+        toastSmall.textContent = (qIndex < TOTAL_QUESTIONS) ? '下一󠇢題' : '結束本回合';
 
         toastOverlay.style.display = 'flex';
         toastOverlay.setAttribute('aria-hidden', 'false');
@@ -597,7 +597,7 @@
       function showStartOnce(){
         if(startedOnce) return;
 
-        startText.textContent = punctuatedLineBreaks('每座山的高度不一樣，一起來看看吧！');
+        startText.textContent = punctuatedLineBreaks('每座山的高度不一󠇡樣，一󠇢起來看看吧！');
 
         startOverlay.style.display = 'flex';
         startOverlay.setAttribute('aria-hidden', 'false');
